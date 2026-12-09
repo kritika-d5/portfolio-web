@@ -1,445 +1,469 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kritika Dubey</title>
-  <meta name="description" content="Kritika Dubey — full-stack developer and final-year CS undergrad in Mumbai. Building observability platforms, real-time systems, and ML-powered apps." />
+  <meta name="description" content="Kritika Dubey — full-stack developer and final-year computer engineering student in Mumbai. Building legal-tech RAG systems, observability platforms, real-time apps, and ML-powered tools." />
+  <meta name="theme-color" content="#0a0a10" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=7" />
-  <script src="sphere.js?v=8" defer></script>
-  <link rel="icon" type="image/png" href="/planet.png">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Silkscreen:wght@400;700&family=Handjet:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=27" />
+  <link rel="icon" type="image/png" href="planet.png" />
+  <script src="main.js?v=27" defer></script>
 </head>
 <body>
 
-  <div class="constellations" aria-hidden="true">
-    <svg style="left:3%; top:1.2%; --d:0s; --t:6.5s" width="118" height="72" viewBox="-4 -4 118 72">
-      <polyline points="0,55 28,38 58,30 92,18 108,44 82,58 58,30" />
-      <circle cx="0" cy="55" r="1.4"/><circle cx="28" cy="38" r="1"/><circle cx="58" cy="30" r="1.2"/><circle cx="92" cy="18" r="1.6"/><circle cx="108" cy="44" r="1"/><circle cx="82" cy="58" r="1.2"/>
-    </svg>
-    <svg style="left:89%; top:0.8%; --d:2.2s; --t:8s" width="114" height="40" viewBox="-4 -4 114 40">
-      <polyline points="0,30 25,10 52,26 80,6 106,20" />
-      <circle cx="0" cy="30" r="1.2"/><circle cx="25" cy="10" r="1.5"/><circle cx="52" cy="26" r="1"/><circle cx="80" cy="6" r="1.4"/><circle cx="106" cy="20" r="1"/>
-    </svg>
-    <svg style="left:2%; top:10%; --d:1.1s; --t:7.2s" width="102" height="60" viewBox="-4 -4 102 60">
-      <polyline points="0,0 30,18 62,24 94,50" />
-      <circle cx="0" cy="0" r="1.5"/><circle cx="30" cy="18" r="1"/><circle cx="62" cy="24" r="1.3"/><circle cx="94" cy="50" r="1"/>
-    </svg>
-    <svg style="left:87%; top:18%; --d:3.4s; --t:6.8s" width="104" height="58" viewBox="-4 -4 104 58">
-      <polyline points="0,40 22,14 50,22 74,0 96,30 60,48 22,14" />
-      <circle cx="0" cy="40" r="1"/><circle cx="22" cy="14" r="1.4"/><circle cx="50" cy="22" r="1"/><circle cx="74" cy="0" r="1.6"/><circle cx="96" cy="30" r="1.1"/><circle cx="60" cy="48" r="1.2"/>
-    </svg>
-    <svg style="left:12%; top:24%; --d:0.6s; --t:8.6s" width="60" height="80" viewBox="-4 -4 60 80">
-      <polyline points="0,0 20,26 46,40 44,70" />
-      <circle cx="0" cy="0" r="1.3"/><circle cx="20" cy="26" r="1"/><circle cx="46" cy="40" r="1.5"/><circle cx="44" cy="70" r="1"/>
-    </svg>
-    <svg style="left:70%; top:30%; --d:4.5s; --t:7.6s" width="92" height="68" viewBox="-4 -4 92 68">
-      <polyline points="0,20 26,0 56,10 82,34 60,58 26,48 0,20" />
-      <circle cx="0" cy="20" r="1.2"/><circle cx="26" cy="0" r="1"/><circle cx="56" cy="10" r="1.4"/><circle cx="82" cy="34" r="1"/><circle cx="60" cy="58" r="1.2"/><circle cx="26" cy="48" r="1"/>
-    </svg>
-    <svg style="left:30%; top:37%; --d:1.8s; --t:6.2s" width="114" height="54" viewBox="-4 -4 114 54">
-      <polyline points="0,44 24,20 52,30 78,8 104,16" />
-      <circle cx="0" cy="44" r="1"/><circle cx="24" cy="20" r="1.3"/><circle cx="52" cy="30" r="1"/><circle cx="78" cy="8" r="1.5"/><circle cx="104" cy="16" r="1"/>
-    </svg>
-    <svg style="left:85%; top:44%; --d:2.9s; --t:9s" width="62" height="72" viewBox="-4 -4 62 72">
-      <polyline points="0,0 24,20 24,48 52,62" />
-      <circle cx="0" cy="0" r="1.2"/><circle cx="24" cy="20" r="1"/><circle cx="24" cy="48" r="1.4"/><circle cx="52" cy="62" r="1"/>
-    </svg>
-    <svg style="left:8%; top:52%; --d:0.3s; --t:7.8s" width="102" height="40" viewBox="-4 -4 102 40">
-      <polyline points="0,30 30,8 64,16 92,0" />
-      <circle cx="0" cy="30" r="1.4"/><circle cx="30" cy="8" r="1"/><circle cx="64" cy="16" r="1.2"/><circle cx="92" cy="0" r="1.5"/>
-    </svg>
-    <svg style="left:55%; top:63%; --d:3.8s; --t:6.9s" width="120" height="38" viewBox="-4 -4 120 38">
-      <polyline points="0,0 26,14 56,8 84,26 110,18" />
-      <circle cx="0" cy="0" r="1"/><circle cx="26" cy="14" r="1.3"/><circle cx="56" cy="8" r="1"/><circle cx="84" cy="26" r="1.4"/><circle cx="110" cy="18" r="1"/>
-    </svg>
-    <svg style="left:22%; top:75%; --d:1.4s; --t:8.4s" width="86" height="54" viewBox="-4 -4 86 54">
-      <polyline points="0,36 20,10 48,0 76,14 70,44" />
-      <circle cx="0" cy="36" r="1.2"/><circle cx="20" cy="10" r="1"/><circle cx="48" cy="0" r="1.5"/><circle cx="76" cy="14" r="1"/><circle cx="70" cy="44" r="1.2"/>
-    </svg>
-    <svg style="left:76%; top:86%; --d:5s; --t:7.4s" width="86" height="56" viewBox="-4 -4 86 56">
-      <polyline points="0,0 28,10 44,36 76,46" />
-      <circle cx="0" cy="0" r="1.4"/><circle cx="28" cy="10" r="1"/><circle cx="44" cy="36" r="1.2"/><circle cx="76" cy="46" r="1"/>
-    </svg>
+  <!-- boot screen: dissolves into the page -->
+  <div class="boot" id="boot" aria-hidden="true">
+    <canvas class="boot-dissolve"></canvas>
+    <div class="boot-inner">
+      <p class="boot-line">&gt; booting kritika.exe<span class="blink">_</span></p>
+      <p class="boot-bar"><span id="boot-bar">[░░░░░░░░░░░░░░░░]</span> <span id="boot-pct">0%</span></p>
+      <p class="boot-sub" id="boot-sub">loading stars…</p>
+    </div>
   </div>
 
-  <header class="site-header">
-    <a class="wordmark" href="#top">hello!</a>
-    <nav>
+  <!-- fx overlay: cursor sparkles + click bursts -->
+  <canvas class="fx" id="fx" aria-hidden="true"></canvas>
+  <div class="cursor" id="cursor" aria-hidden="true"><img alt="" /><span class="cursor-label"></span></div>
+
+  <a class="skip" href="#work">skip to content</a>
+
+  <header class="nav">
+    <a class="logo" href="#top" aria-label="Kritika Dubey, back to top">
+      <canvas class="logo-planet" width="12" height="12" aria-hidden="true"></canvas>
+      <span>kritika</span>
+    </a>
+    <nav class="links" aria-label="Sections">
       <a href="#work">work</a>
       <a href="#projects">projects</a>
       <a href="#tools">tools</a>
       <a href="#contact">contact</a>
     </nav>
+    <span class="clock" aria-label="Local time in Mumbai"><span class="dot"></span>MUM <span id="clock">--:--</span> IST</span>
   </header>
 
   <main id="top">
 
     <!-- ============ HERO ============ -->
-    <section class="hero">
-      <div class="sphere" id="sphere" aria-hidden="true"><canvas></canvas></div>
-      <p class="kicker">Mumbai, India</p>
-      <h1>Kritika <em>Dubey</em></h1>
-      <p class="lede">
-        final-year computer engineering student eager to learn, 
-        build, and grow. currently exploring machine learning, ai,
-        and backend development.
-      </p>
-      <div class="hero-links">
-        <a href="https://github.com/kritika-d5" target="_blank" rel="noopener">github ↗</a>
-        <a href="https://linkedin.com/in/kritika-dubey" target="_blank" rel="noopener">linkedin ↗</a>
-        <a href="mailto:kritikadubey2005@gmail.com">email ↗</a>
+    <section class="hero" id="hero">
+      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-text">
+        <p class="kicker">&gt; hello, world. i'm</p>
+        <h1><span class="h1-line">Kritika </span><span class="h1-line accent">Dubey</span></h1>
+        <p class="lede">
+          final-year computer engineering student in mumbai, eager to learn,
+          build, and grow. currently exploring machine learning, ai, and
+          backend development.
+        </p>
+        <div class="hero-links">
+          <a class="btn" href="https://github.com/kritika-d5" target="_blank" rel="noopener">github ↗</a>
+          <a class="btn" href="https://linkedin.com/in/kritika-dubey" target="_blank" rel="noopener">linkedin ↗</a>
+          <a class="btn btn-solid" href="#contact">say hi</a>
+        </div>
       </div>
+      <p class="hint" aria-hidden="true">
+        <span class="hint-fine">move to draw constellations · click for a shockwave · drag the planet</span>
+        <span class="hint-touch">tap for a shockwave · drag the planet</span>
+      </p>
+      <a class="scroll-cue" href="#work" aria-label="Scroll to experience">▼</a>
     </section>
 
     <!-- ============ EXPERIENCE ============ -->
-    <section id="work">
+    <section id="work" class="section">
       <div class="section-head">
         <span class="section-num">01</span>
-        <h2>Experience</h2>
+        <div>
+          <h2 data-scramble>Experience</h2>
+          <p class="section-sub">// mission log</p>
+        </div>
         <div class="tabs" role="tablist" aria-label="Experience type">
-          <button class="tab active" role="tab" aria-selected="true" data-panel="panel-internships">internships</button>
-          <button class="tab" role="tab" aria-selected="false" data-panel="panel-other">other</button>
+          <button class="tab active" role="tab" aria-selected="true" aria-controls="panel-internships" id="tab-internships" data-panel="panel-internships">internships</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="panel-other" id="tab-other" data-panel="panel-other">other</button>
         </div>
       </div>
 
-      <div id="panel-internships" class="tab-panel active" role="tabpanel">
-        <article class="job">
-          <div class="job-meta">
-            <span class="job-date">Dec 2025 — Jan 2026</span>
-          </div>
-          <div class="job-body">
-            <h3>Full Stack Developer Intern · <span class="org">Brained</span></h3>
-            <p>
-              Delivered a production-ready observability foundation for a software
-              consultancy, Prometheus, Loki, and Promtail with structured JSON
-              logging across multiple projects - plus a customizable Recharts
-              dashboard system with three preset layouts (application,
-              infrastructure, business KPIs), shipped as a handover-ready platform.
-            </p>
-            <ul class="tags"><li>Prometheus</li><li>Loki</li><li>Promtail</li><li>Recharts</li><li>Node.js</li></ul>
-          </div>
-        </article>
+      <div class="flight">
+        <div class="flight-track" aria-hidden="true">
+          <div class="flight-trail"></div>
+          <img class="rocket" alt="" />
+        </div>
 
-        <article class="job">
-          <div class="job-meta">
-            <span class="job-date">Jun — Dec 2025</span>
-          </div>
-          <div class="job-body">
-            <h3>Deep Learning Research Intern · <span class="org">KJSCE</span></h3>
-            <p>
-              Built a full-stack diagnostic web app serving real-time
-              inference from an ensemble of four CNN models (ResNet50, DenseNet121,
-              AlexNet) at 92.4% accuracy with sub-2s latency. Designed the MRI
-              upload-to-inference pipeline, a risk-assessment survey flow, and
-              model-interpretability visualizations for end users.
-            </p>
-            <ul class="tags"><li>PyTorch</li><li>React</li><li>REST</li><li>Grad-CAM</li></ul>
-          </div>
-        </article>
+        <div class="flight-panels">
+          <div id="panel-internships" class="tab-panel" role="tabpanel" aria-labelledby="tab-internships">
+            <article class="job">
+              <span class="job-node" aria-hidden="true"></span>
+              <p class="job-date">Dec 2025 — Jan 2026</p>
+              <h3>Full Stack Developer Intern <span class="org">@ Brained</span></h3>
+              <p>
+                Delivered a production-ready observability foundation for a software
+                consultancy: Prometheus, Loki, and Promtail with structured JSON
+                logging across multiple projects, plus a customizable Recharts
+                dashboard system with three preset layouts (application,
+                infrastructure, business KPIs), shipped as a handover-ready platform.
+              </p>
+              <ul class="tags"><li>Prometheus</li><li>Loki</li><li>Promtail</li><li>Recharts</li><li>Node.js</li></ul>
+            </article>
 
-        <article class="job">
-          <div class="job-meta">
-            <span class="job-date">Jul — Oct 2025</span>
-          </div>
-          <div class="job-body">
-            <h3>Full Stack Developer Intern · <span class="org">KJSCE</span></h3>
-            <p>
-              Designed a multi-institute timetable analytics backend with 7+ REST
-              endpoints for classroom availability, faculty workload, and space
-              utilization — plus a natural-language chatbot for schedule querying.
-            </p>
-            <ul class="tags"><li>FastAPI</li><li>Oracle DB</li><li>Node.js</li><li>LLM APIs</li></ul>
-          </div>
-        </article>
-      </div>
+            <article class="job">
+              <span class="job-node" aria-hidden="true"></span>
+              <p class="job-date">Jun — Dec 2025</p>
+              <h3>Deep Learning Research Intern <span class="org">@ KJSCE</span></h3>
+              <p>
+                Built a full-stack diagnostic web app serving real-time inference
+                from an ensemble of four CNN models (ResNet50, DenseNet121, AlexNet)
+                at 92.4% accuracy with sub-2s latency. Designed the MRI
+                upload-to-inference pipeline, a risk-assessment survey flow, and
+                model-interpretability visualizations for end users.
+              </p>
+              <ul class="tags"><li>PyTorch</li><li>React</li><li>REST</li><li>Grad-CAM</li></ul>
+            </article>
 
-      <div id="panel-other" class="tab-panel" role="tabpanel" hidden>
-        <article class="job">
-          <div class="job-meta">
-            <span class="job-date">2025 — ongoing</span>
+            <article class="job">
+              <span class="job-node" aria-hidden="true"></span>
+              <p class="job-date">Jul — Oct 2025</p>
+              <h3>Full Stack Developer Intern <span class="org">@ KJSCE</span></h3>
+              <p>
+                Designed a multi-institute timetable analytics backend with 7+ REST
+                endpoints for classroom availability, faculty workload, and space
+                utilization, plus a natural-language chatbot for schedule querying.
+              </p>
+              <ul class="tags"><li>FastAPI</li><li>Oracle DB</li><li>Node.js</li><li>LLM APIs</li></ul>
+            </article>
           </div>
-          <div class="job-body">
-            <h3>Open Source Contributor · <span class="org">GSSoC</span></h3>
-            <p>
-              Contributing to open-source projects through GirlScript Summer of
-              Code '26.
-            </p>
-            <ul class="tags"><li>Open Source</li><li>Git &amp; GitHub</li><li>React</li></ul>
-          </div>
-        </article>
 
-        <article class="job">
-          <div class="job-meta">
-            <span class="job-date">2026</span>
-          </div>
-          <div class="job-body">
-            <h3>Scholar · <span class="org">SheFi Season 17</span></h3>
-            <p>
-              Selected for SheFi's web3 &amp; DeFi cohort - interested in exploring
-              smart contracts, DeFi protocols, and the on-chain ecosystem alongside 
+          <div id="panel-other" class="tab-panel" role="tabpanel" aria-labelledby="tab-other" hidden>
+            <article class="job">
+              <span class="job-node" aria-hidden="true"></span>
+              <p class="job-date">May — Aug 2026</p>
+              <h3>Open Source Contributor <span class="org">@ GSSoC</span></h3>
+              <p>Contributing to open-source projects through GirlScript Summer of Code '26.</p>
+              <ul class="tags"><li>Open Source</li><li>Git &amp; GitHub</li><li>React</li></ul>
+            </article>
 
-              a global community of women in tech.
-            </p>
-            <ul class="tags"><li>web3</li><li>DeFi</li><li>Smart Contracts</li></ul>
+            <article class="job">
+              <span class="job-node" aria-hidden="true"></span>
+              <p class="job-date">Aug 2026</p>
+              <h3>Scholar <span class="org">@ SheFi Season 17</span></h3>
+              <p>
+                Selected for SheFi's web3 &amp; DeFi cohort, exploring smart
+                contracts, DeFi protocols, and the on-chain ecosystem alongside a
+                global community of women in tech.
+              </p>
+              <ul class="tags"><li>web3</li><li>DeFi</li><li>Smart Contracts</li></ul>
+            </article>
           </div>
-        </article>
-
-        <article class="job">
-          <div class="job-meta">
-            <span class="job-date">2024 — 2025</span>
-          </div>
-          <div class="job-body">
-            <h3>Hackathon Achievements</h3>
-            <ul class="wins">
-              <li><strong>Runner-up</strong> — Neurathon Hackathon (Brained)</li>
-              <li><strong>Top 5 finalist</strong> — TSEC Need For Code 4.0 &amp; SPIT (AI/ML)</li>
-              <li><strong>Best App award</strong> — Google Search × AppSheet Hackathon</li>
-            </ul>
-          </div>
-        </article>
+        </div>
       </div>
     </section>
 
     <!-- ============ PROJECTS ============ -->
-    <section id="projects">
+    <section id="projects" class="section">
       <div class="section-head">
         <span class="section-num">02</span>
-        <h2>Projects</h2>
+        <div>
+          <h2 data-scramble>Projects</h2>
+          <p class="section-sub">// launches<span class="hint-fine"> · hover a screen to speed it up</span></p>
+        </div>
       </div>
 
-      <article class="project">
-        <header>
-          <h3>Archipelago</h3>
-          <div class="project-links">
-            <span class="live-wrap"><a href="https://archipelago-vercel.vercel.app/" target="_blank" rel="noopener">live ↗</a><span class="popup" aria-hidden="true"><span class="popup-bar"><i></i><i></i><i></i><em>archipelago-vercel.vercel.app</em></span><span class="popup-frame"><iframe data-src="https://archipelago-vercel.vercel.app/" tabindex="-1" title="" loading="lazy"></iframe></span></span></span>
-            <a href="https://github.com/kritika-d5/archipelago" target="_blank" rel="noopener">code ↗</a>
-          </div>
-        </header>
-        <p>
-          Turns multi-repo GitHub organizations into a living knowledge graph.
-          A static-analysis pipeline (Python <code>ast</code>) compiles a DAG of
-          microservice dependencies with NetworkX, surfaced through an
-          Architecture Hub with live docs and what-if change-impact analysis.
-        </p>
-        <ul class="tags"><li>React</li><li>FastAPI</li><li>MongoDB</li><li>NetworkX</li><li>Groq / Llama-3.3</li></ul>
-      </article>
+      <div class="project-grid">
 
-      <article class="project">
-        <header>
-          <h3>Waypoint Extension</h3>
-          <div class="project-links">
-            <a href="https://github.com/kritika-d5/Waypoint-Extension" target="_blank" rel="noopener">code ↗</a>
+        <article class="project featured">
+          <div class="screen"><canvas data-scene="legal" aria-hidden="true"></canvas><span class="screen-tag">new</span></div>
+          <div class="project-body">
+            <header>
+              <h3>Legal Research + FIR Assistant</h3>
+              <div class="project-links">
+                <a href="https://github.com/kritika-d5/ly-legal-research-platform" target="_blank" rel="noopener">code ↗</a>
+              </div>
+            </header>
+            <p>
+              Search and question-answering over a citation-aware corpus of Indian
+              bail jurisprudence: 198 judgments, 7,722 embedded chunks, and 336
+              citation edges. Rank cases for a question, read the official PDF,
+              get a structured summary of the outcome (granted or rejected, with
+              reasons and supporting paragraphs), explore the citation graph, or
+              chat with a single judgment. A separate, isolated FIR assistant
+              collects an incident conversationally, extracts structured facts,
+              flags contradictions, and drafts the FIR.
+            </p>
+            <ul class="tags"><li>React</li><li>Express</li><li>FastAPI</li><li>MongoDB Atlas</li><li>BGE embeddings</li><li>Groq</li></ul>
           </div>
-        </header>
-        <p>
-          An AI-powered Chrome extension that guides users through any website step
-          by step. It grounds LLM responses in the live DOM, highlighting the exact
-          elements to interact without relying on vision models.
-        </p>
-        <ul class="tags"><li>Chrome Extension</li><li>Manifest V3</li><li>JavaScript</li><li>LLM</li></ul>
-      </article>
+        </article>
 
-      <article class="project">
-        <header>
-          <h3>Collab Editor</h3>
-          <div class="project-links">
-            <span class="live-wrap"><a href="https://collab-editor-frontend-six.vercel.app/" target="_blank" rel="noopener">live ↗</a><span class="popup" aria-hidden="true"><span class="popup-bar"><i></i><i></i><i></i><em>collab-editor-frontend-six.vercel.app</em></span><span class="popup-frame"><iframe data-src="https://collab-editor-frontend-six.vercel.app/" tabindex="-1" title="" loading="lazy"></iframe></span></span></span>
-            <a href="https://github.com/kritika-d5/collab-editor" target="_blank" rel="noopener">code ↗</a>
+        <article class="project">
+          <div class="screen"><canvas data-scene="archipelago" aria-hidden="true"></canvas></div>
+          <div class="project-body">
+            <header>
+              <h3>Archipelago</h3>
+              <div class="project-links">
+                <span class="live-wrap"><a href="https://archipelago-vercel.vercel.app/" target="_blank" rel="noopener">live ↗</a><span class="popup" aria-hidden="true"><span class="popup-bar"><i></i><i></i><i></i><em>archipelago-vercel.vercel.app</em></span><span class="popup-frame"><iframe data-src="https://archipelago-vercel.vercel.app/" tabindex="-1" title="" loading="lazy"></iframe></span></span></span>
+                <a href="https://github.com/kritika-d5/archipelago" target="_blank" rel="noopener">code ↗</a>
+              </div>
+            </header>
+            <p>
+              Turns multi-repo GitHub organizations into a living knowledge graph.
+              A static-analysis pipeline (Python <code>ast</code>) compiles a DAG of
+              microservice dependencies with NetworkX, surfaced through an
+              Architecture Hub with live docs and what-if change-impact analysis.
+            </p>
+            <ul class="tags"><li>React</li><li>FastAPI</li><li>MongoDB</li><li>NetworkX</li><li>Groq / Llama-3.3</li></ul>
           </div>
-        </header>
-        <p>
-          A from-scratch real-time collaborative code editor - Yjs CRDTs +
-          Monaco with live cursor presence, JWT auth, room approval, chat,
-          history replay, and code execution. Redis-backed session layer over
-          PostgreSQL.
-        </p>
-        <ul class="tags"><li>TypeScript</li><li>Yjs CRDT</li><li>Socket.io</li><li>Redis</li><li>PostgreSQL</li></ul>
-      </article>
+        </article>
 
-      <article class="project">
-        <header>
-          <h3>NewsPrism</h3>
-          <div class="project-links">
-            <a href="https://github.com/kritika-d5/NewsPrism" target="_blank" rel="noopener">code ↗</a>
+        <article class="project">
+          <div class="screen"><canvas data-scene="collab" aria-hidden="true"></canvas></div>
+          <div class="project-body">
+            <header>
+              <h3>Collab Editor</h3>
+              <div class="project-links">
+                <span class="live-wrap"><a href="https://collab-editor-frontend-six.vercel.app/" target="_blank" rel="noopener">live ↗</a><span class="popup" aria-hidden="true"><span class="popup-bar"><i></i><i></i><i></i><em>collab-editor-frontend-six.vercel.app</em></span><span class="popup-frame"><iframe data-src="https://collab-editor-frontend-six.vercel.app/" tabindex="-1" title="" loading="lazy"></iframe></span></span></span>
+                <a href="https://github.com/kritika-d5/collab-editor" target="_blank" rel="noopener">code ↗</a>
+              </div>
+            </header>
+            <p>
+              A from-scratch real-time collaborative code editor: Yjs CRDTs +
+              Monaco with live cursor presence, JWT auth, room approval, chat,
+              history replay, and code execution. Redis-backed session layer over
+              PostgreSQL.
+            </p>
+            <ul class="tags"><li>TypeScript</li><li>Yjs CRDT</li><li>Socket.io</li><li>Redis</li><li>PostgreSQL</li></ul>
           </div>
-        </header>
-        <p>
-          Analyzes how different outlets frame the same event. A newsroom of
-          autonomous agents ingests articles, groups coverage of the same story,
-          verifies the facts each source reports, and flags what's emphasized,
-          omitted, or spun.
-        </p>
-        <ul class="tags"><li>Python</li><li>Agents</li><li>NLP</li><li>LLM APIs</li></ul>
-      </article>
+        </article>
 
-      <article class="project">
-        <header>
-          <h3>Athenaeum</h3>
-          <div class="project-links">
-            <span class="live-wrap"><a href="https://athenaeum-13.vercel.app" target="_blank" rel="noopener">live ↗</a><span class="popup" aria-hidden="true"><span class="popup-bar"><i></i><i></i><i></i><em>athenaeum-13.vercel.app</em></span><span class="popup-frame"><iframe data-src="https://athenaeum-13.vercel.app" tabindex="-1" title="" loading="lazy"></iframe></span></span></span>
-            <a href="https://github.com/kritika-d5/Athenaeum" target="_blank" rel="noopener">code ↗</a>
+        <article class="project">
+          <div class="screen"><canvas data-scene="prism" aria-hidden="true"></canvas></div>
+          <div class="project-body">
+            <header>
+              <h3>NewsPrism</h3>
+              <div class="project-links">
+                <a href="https://github.com/kritika-d5/NewsPrism" target="_blank" rel="noopener">code ↗</a>
+              </div>
+            </header>
+            <p>
+              Analyzes how different outlets frame the same event. A newsroom of
+              autonomous agents ingests articles, groups coverage of the same story,
+              verifies the facts each source reports, flags what's emphasized,
+              omitted, or spun, and computes a transparent Bias Index.
+            </p>
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>LangChain agents</li><li>spaCy</li><li>Pinecone</li></ul>
           </div>
-        </header>
-        <p>
-          A dark-academia book tracker: shelve books, write reviews, and join
-          reader circles. Built with Django and an unreasonable amount of
-          attention to typography.
-        </p>
-        <ul class="tags"><li>Django</li><li>Python</li><li>CSS</li></ul>
-      </article>
+        </article>
+
+        <article class="project">
+          <div class="screen"><canvas data-scene="waypoint" aria-hidden="true"></canvas></div>
+          <div class="project-body">
+            <header>
+              <h3>Waypoint Extension</h3>
+              <div class="project-links">
+                <a href="https://github.com/kritika-d5/Waypoint-Extension" target="_blank" rel="noopener">code ↗</a>
+              </div>
+            </header>
+            <p>
+              An AI-powered Chrome extension: tell it your goal on any web app and
+              it guides you element by element, spotlighting each step on the live
+              page. LLM-guided, grounded in the real DOM, no vision models.
+            </p>
+            <ul class="tags"><li>Chrome Extension</li><li>Manifest V3</li><li>JavaScript</li><li>LLM</li></ul>
+          </div>
+        </article>
+
+        <article class="project featured flip">
+          <div class="screen"><canvas data-scene="gradguide" aria-hidden="true"></canvas><span class="screen-tag">new</span></div>
+          <div class="project-body">
+            <header>
+              <h3>GradGuide Counsellor Assist</h3>
+              <div class="project-links">
+                <a href="https://drive.google.com/file/d/1JzHHtBwBXQRocntNa9jcEt3TaeFlnJ_3/view?usp=sharing" target="_blank" rel="noopener">demo ↗</a>
+                <a href="https://github.com/kritika-d5/gradguide-assistant-extension" target="_blank" rel="noopener">code ↗</a>
+              </div>
+            </header>
+            <p>
+              A private Chrome side panel that sits beside a live Google Meet
+              counselling session. With the counsellor's opt-in it listens, builds
+              the student's profile as the conversation goes, and keeps a ranked,
+              explained course shortlist ready. Nothing applies without the
+              counsellor's confirmation.
+            </p>
+            <ul class="tags"><li>Chrome Side Panel</li><li>Python</li><li>Recommendation engine</li><li>Speech-to-profile</li></ul>
+          </div>
+        </article>
+      </div>
+
+      <!-- archive -->
+      <div class="archive">
+        <h3 class="archive-title">more from the archive <span>// click a row to open it</span></h3>
+        <ul class="archive-list">
+          <li>
+            <details>
+              <summary><span class="a-name">DocAnalyser</span><span class="a-what">RAG document Q&amp;A with cited answers</span><span class="a-tags">Python · Groq</span></summary>
+              <div class="a-body">
+                <p>Upload PDFs, Word, or text files and ask questions in natural language. Chunks are embedded locally with MiniLM; answers are grounded strictly in retrieved chunks, cite their source, and refuse when the document doesn't contain the answer. One-click summaries too.</p>
+                <p class="a-links"><a href="https://rag-doc-analyser.vercel.app" target="_blank" rel="noopener">live ↗</a><a href="https://github.com/kritika-d5/RAG-DocAnalyser" target="_blank" rel="noopener">code ↗</a></p>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary><span class="a-name">Migration Reconciler</span><span class="a-what">CSV → database migration with a pass/fail sign-off</span><span class="a-tags">Python · SQL</span></summary>
+              <div class="a-body">
+                <p>Migrates a messy CSV into a relational database and validates the result against the source: did every row arrive, did values silently corrupt, are there duplicate keys, does the data match its schema contract. Runs on SQLite out of the box, PostgreSQL with one flag, and exits non-zero on failure so it can gate a pipeline.</p>
+                <p class="a-links"><a href="https://github.com/kritika-d5/migration-reconciler" target="_blank" rel="noopener">code ↗</a></p>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary><span class="a-name">GlitchGuard</span><span class="a-what">centralized error logging, built at Neurathon</span><span class="a-tags">Node.js · MongoDB</span></summary>
+              <div class="a-body">
+                <p>Logs errors from browser, server, and database in one place, with dashboard-ready aggregate queries, email alerts for critical or repeated errors, and rule-based automatic log archival. Morgan for HTTP logs, Winston for application logs.</p>
+                <p class="a-links"><a href="https://github.com/kritika-d5/error-management-system" target="_blank" rel="noopener">code ↗</a></p>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary><span class="a-name">Credit Default Prediction</span><span class="a-what">explainable credit-risk model</span><span class="a-tags">Python · scikit-learn</span></summary>
+              <div class="a-body">
+                <p>An end-to-end ML pipeline on the Give Me Some Credit dataset: cleaning, SMOTE for class imbalance, feature engineering, model training and evaluation, and SHAP explanations of what drives each prediction.</p>
+                <p class="a-links"><a href="https://github.com/kritika-d5/credit-default-prediction" target="_blank" rel="noopener">code ↗</a></p>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary><span class="a-name">Athenaeum</span><span class="a-what">dark-academia book tracker</span><span class="a-tags">Django · CSS</span></summary>
+              <div class="a-body">
+                <p>Shelve books, write reviews, and join reader circles. Built with Django and an unreasonable amount of attention to typography.</p>
+                <p class="a-links"><a href="https://athenaeum-13.vercel.app" target="_blank" rel="noopener">live ↗</a><a href="https://github.com/kritika-d5/Athenaeum" target="_blank" rel="noopener">code ↗</a></p>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details>
+              <summary><span class="a-name">TSP Visualizer</span><span class="a-what">travelling salesman, step by step</span><span class="a-tags">vanilla JS</span></summary>
+              <div class="a-body">
+                <p>An interactive visualizer for the Travelling Salesman Problem with step-by-step explanations and a log of each move. Pure HTML, CSS, and JavaScript, no frameworks.</p>
+                <p class="a-links"><a href="https://kritika-d5.github.io/Travelling-Salesman-Simulation/" target="_blank" rel="noopener">live ↗</a><a href="https://github.com/kritika-d5/Travelling-Salesman-Simulation" target="_blank" rel="noopener">code ↗</a></p>
+              </div>
+            </details>
+          </li>
+        </ul>
+      </div>
     </section>
 
     <!-- ============ TOOLS ============ -->
-    <section id="tools">
+    <section id="tools" class="section">
       <div class="section-head">
         <span class="section-num">03</span>
-        <h2>Tools I&rsquo;ve worked with</h2>
-      </div>
-      <div class="marquee">
-        <div class="marquee-track">
-          <ul class="marquee-group">
-            <li class="chip"><img src="https://cdn.simpleicons.org/python" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Python</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/openjdk" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Java</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/c" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />C</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/javascript" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />JavaScript</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/typescript" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />TypeScript</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/react" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />React</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/nodedotjs" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Node.js</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/fastapi" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />FastAPI</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/springboot" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Spring Boot</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/mongodb" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />MongoDB</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/postgresql" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />PostgreSQL</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/redis" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Redis</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/oracle/c74634" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Oracle DB</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/docker" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Docker</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/pytorch" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />PyTorch</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/scikitlearn" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />scikit-learn</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/numpy" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />NumPy</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/pandas/9b9784" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Pandas</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/prometheus" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Prometheus</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/grafana" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Grafana Loki</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/socketdotio/9b9784" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Socket.io</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/git" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Git</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/github/9b9784" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />GitHub</li>
-          </ul>
-          <ul class="marquee-group" aria-hidden="true">
-            <li class="chip"><img src="https://cdn.simpleicons.org/python" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Python</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/openjdk" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Java</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/c" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />C</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/javascript" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />JavaScript</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/typescript" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />TypeScript</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/react" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />React</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/nodedotjs" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Node.js</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/fastapi" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />FastAPI</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/springboot" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Spring Boot</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/mongodb" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />MongoDB</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/postgresql" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />PostgreSQL</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/redis" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Redis</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/oracle/c74634" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Oracle DB</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/docker" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Docker</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/pytorch" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />PyTorch</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/scikitlearn" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />scikit-learn</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/numpy" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />NumPy</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/pandas/9b9784" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Pandas</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/prometheus" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Prometheus</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/grafana" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Grafana Loki</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/socketdotio/9b9784" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Socket.io</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/git" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />Git</li>
-            <li class="chip"><img src="https://cdn.simpleicons.org/github/9b9784" alt="" width="16" height="16" loading="lazy" onerror="this.remove()" />GitHub</li>
-          </ul>
+        <div>
+          <h2 data-scramble>Tools</h2>
+          <p class="section-sub">// inventory · <span class="hint-fine">hover</span><span class="hint-touch">tap</span> an item to inspect it</p>
         </div>
+        <div class="tabs filters" role="group" aria-label="Filter tools">
+          <button class="tab active" data-filter="all" aria-pressed="true">all</button>
+          <button class="tab" data-filter="lang" aria-pressed="false">languages</button>
+          <button class="tab" data-filter="web" aria-pressed="false">web</button>
+          <button class="tab" data-filter="ml" aria-pressed="false">data &amp; ml</button>
+          <button class="tab" data-filter="db" aria-pressed="false">databases</button>
+          <button class="tab" data-filter="infra" aria-pressed="false">infra</button>
+        </div>
+      </div>
+
+      <div class="inventory-wrap">
+        <ul class="inventory" id="inventory" aria-label="Tools I've worked with"></ul>
+        <aside class="inspect" id="inspect" aria-live="polite">
+          <p class="inspect-empty">&gt; select an item</p>
+        </aside>
       </div>
     </section>
 
-    <!-- ============ EDUCATION ============ -->
-    <section id="education">
+    <!-- ============ STATS ============ -->
+    <section id="education" class="section">
       <div class="section-head">
         <span class="section-num">04</span>
-        <h2>Education</h2>
+        <div>
+          <h2 data-scramble>Player stats</h2>
+          <p class="section-sub">// education &amp; achievements</p>
+        </div>
       </div>
-      <article class="job">
-        <div class="job-meta">
-          <span class="job-date">2023 — 2027</span>
-        </div>
-        <div class="job-body">
-          <h3>B.Tech, Computer Engineering · <span class="org">KJ Somaiya School of Engineering</span></h3>
-          <p>
-            Honors in Data Science · CGPA 9.9 · Mumbai, India.
-            Coursework in OOP, data structures &amp; algorithms, DBMS,
-            operating systems, and cloud computing.
-          </p>
-        </div>
-      </article>
+
+      <div class="stats-grid">
+        <article class="panel stat-card">
+          <p class="panel-label">education</p>
+          <h3>B.Tech, Computer Engineering</h3>
+          <p class="org-line">KJ Somaiya School of Engineering · Mumbai · 2023 — 2027</p>
+          <dl class="stat-rows">
+            <div class="stat-row">
+              <dt>CGPA</dt>
+              <dd><span class="meter" style="--v:99" aria-hidden="true"><i></i></span><span class="meter-val">9.9 / 10</span></dd>
+            </div>
+            <div class="stat-row">
+              <dt>Honors</dt>
+              <dd>Data Science</dd>
+            </div>
+            <div class="stat-row">
+              <dt>Coursework</dt>
+              <dd>OOP · DSA · DBMS · operating systems · cloud computing</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="panel achievements">
+          <p class="panel-label">achievements unlocked <span id="ach-count">3/3</span></p>
+          <ul class="ach-list">
+            <li class="ach">
+              <canvas class="ach-icon" data-sprite="trophy" aria-hidden="true"></canvas>
+              <div><strong>Runner-up</strong><span>Neurathon Hackathon (Brained)</span></div>
+            </li>
+            <li class="ach">
+              <canvas class="ach-icon" data-sprite="medal" aria-hidden="true"></canvas>
+              <div><strong>Top 5 finalist</strong><span>TSEC Need For Code 4.0 &amp; SPIT (AI/ML)</span></div>
+            </li>
+            <li class="ach">
+              <canvas class="ach-icon" data-sprite="star" aria-hidden="true"></canvas>
+              <div><strong>Best App award</strong><span>Google Search × AppSheet Hackathon</span></div>
+            </li>
+          </ul>
+        </article>
+      </div>
     </section>
 
     <!-- ============ CONTACT ============ -->
-    <section id="contact">
+    <section id="contact" class="section contact">
       <div class="section-head">
         <span class="section-num">05</span>
-        <h2>Contact</h2>
+        <div>
+          <h2 data-scramble>Say hi.</h2>
+          <p class="section-sub">// open a channel</p>
+        </div>
       </div>
-      <p class="contact-lede">
-        Have a role, a project, or just want to talk shop?
-        <br /><a class="big-mail" href="mailto:kritikadubey2005@gmail.com">kritikadubey2005@gmail.com</a>
-      </p>
+      <p class="contact-lede">Have a role, a project, or just want to talk shop? My inbox is open.</p>
+      <div class="terminal">
+        <div class="terminal-bar"><i></i><i></i><i></i><span>~/contact</span></div>
+        <div class="terminal-body">
+          <p><span class="prompt">$</span> mail <a class="mail" href="mailto:kritikadubey2005@gmail.com">kritikadubey2005@gmail.com</a></p>
+          <div class="terminal-actions">
+            <button class="btn" id="copy-mail" data-email="kritikadubey2005@gmail.com">[ copy ]</button>
+            <a class="btn btn-solid" href="mailto:kritikadubey2005@gmail.com">send ↗</a>
+            <a class="btn" href="https://github.com/kritika-d5" target="_blank" rel="noopener">github ↗</a>
+            <a class="btn" href="https://linkedin.com/in/kritika-dubey" target="_blank" rel="noopener">linkedin ↗</a>
+          </div>
+          <p class="terminal-out" id="copy-out" aria-live="polite"></p>
+        </div>
+      </div>
     </section>
 
   </main>
 
-  <footer class="site-footer">
-    <span class="foot-left">Kritika Dubey</span>
-    <span class="foot-links">
-      <a href="https://github.com/kritika-d5" target="_blank" rel="noopener">github</a> ·
-      <a href="https://linkedin.com/in/kritika-dubey" target="_blank" rel="noopener">linkedin</a>
-    </span>
+  <footer class="footer">
+    <span>© 2026 kritika dubey · drawn pixel by pixel</span>
+    <a href="#top" class="to-top">back to orbit ↑</a>
   </footer>
 
-  <script>
-    document.querySelectorAll('.tab').forEach(tab => {
-      tab.addEventListener('click', () => {
-        document.querySelectorAll('.tab').forEach(t => {
-          t.classList.remove('active');
-          t.setAttribute('aria-selected', 'false');
-        });
-        document.querySelectorAll('.tab-panel').forEach(p => {
-          p.classList.remove('active');
-          p.hidden = true;
-        });
-        tab.classList.add('active');
-        tab.setAttribute('aria-selected', 'true');
-        const panel = document.getElementById(tab.dataset.panel);
-        panel.classList.add('active');
-        panel.hidden = false;
-      });
-    });
-
-    // live-preview popups: load iframe on first hover
-    document.querySelectorAll('.live-wrap').forEach(w => {
-      w.addEventListener('mouseenter', () => {
-        const f = w.querySelector('iframe');
-        if (f && !f.src) f.src = f.dataset.src;
-      }, { once: true });
-    });
-
-    // scroll reveal
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      const observer = new IntersectionObserver(entries => {
-        for (const entry of entries) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            observer.unobserve(entry.target);
-          }
-        }
-      }, { threshold: 0.12 });
-
-      document.querySelectorAll('.section-head, .job, .project, .contact-lede').forEach(el => {
-        el.classList.add('reveal');
-        observer.observe(el);
-      });
-    }
-  </script>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

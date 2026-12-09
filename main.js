@@ -483,12 +483,12 @@
      random pixel cells. Plays once per browser session.
      ============================================================ */
   const boot = $('#boot');
-  let seen = false;
-  try { seen = sessionStorage.getItem('kd-booted') === '1'; } catch (e) { /* storage blocked */ }
-  if (reduced || seen) {
+  const root = document.documentElement;
+  // the inline script in <head> decides whether to show the boot screen
+  // (first visit this session, motion allowed), so it is up from first paint
+  if (!root.classList.contains('boot-on')) {
     boot.classList.add('gone');
   } else {
-    document.body.classList.add('booting');
     const bc = $('.boot-dissolve', boot), bx = bc.getContext('2d');
     const CELL = 24;
     const cols = Math.ceil(innerWidth / CELL), rows = Math.ceil(innerHeight / CELL);
@@ -496,33 +496,43 @@
     bx.fillStyle = C.bg; bx.fillRect(0, 0, cols, rows);
     const bar = $('#boot-bar'), pct = $('#boot-pct'), sub = $('#boot-sub');
     const msgs = ['loading stars…', 'spinning up the planet…', 'placing pixels…', 'ready.'];
-    const t0 = performance.now(), DUR = 1000;
+    const t0 = performance.now(), DUR = 480;
+    let dissolving = false;
     const tick = now => {
-      const k = Math.min(1, (now - t0) / DUR);
+      if (dissolving) return;
+      const k = clamp((now - t0) / DUR, 0, 1); // rAF time can precede t0
       const filled = Math.round(k * 16);
       bar.textContent = '[' + '█'.repeat(filled) + '░'.repeat(16 - filled) + ']';
       pct.textContent = Math.round(k * 100) + '%';
       sub.textContent = msgs[Math.min(msgs.length - 1, Math.floor(k * msgs.length))];
-      if (k < 1) requestAnimationFrame(tick); else setTimeout(dissolve, 160);
+      if (k < 1) requestAnimationFrame(tick); else setTimeout(dissolve, 60);
     };
     requestAnimationFrame(tick);
+    const finish = () => {
+      boot.classList.add('gone');
+      root.classList.remove('boot-on');
+      try { sessionStorage.setItem('kd-booted', '1'); } catch (e) { /* ignore */ }
+    };
     const dissolve = () => {
+      if (dissolving) return;
+      dissolving = true;
       boot.classList.add('done');
-      document.body.classList.remove('booting');
       const cells = [];
       for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++) cells.push([x, y]);
       for (let i = cells.length - 1; i > 0; i--) { const j = (Math.random() * (i + 1)) | 0; [cells[i], cells[j]] = [cells[j], cells[i]]; }
-      const d0 = performance.now(), DD = 650;
+      const d0 = performance.now(), DD = 360;
       let done = 0;
       const step = now => {
-        const k = Math.min(1, (now - d0) / DD);
+        const k = clamp((now - d0) / DD, 0, 1);
         const target = Math.floor(ease(k) * cells.length);
         for (; done < target; done++) bx.clearRect(cells[done][0], cells[done][1], 1, 1);
-        if (k < 1) requestAnimationFrame(step);
-        else { boot.classList.add('gone'); try { sessionStorage.setItem('kd-booted', '1'); } catch (e) { /* ignore */ } }
+        if (k < 1) requestAnimationFrame(step); else finish();
       };
       requestAnimationFrame(step);
     };
+    // impatient? any tap or key skips straight to the reveal
+    addEventListener('pointerdown', dissolve, { once: true });
+    addEventListener('keydown', dissolve, { once: true });
   }
 
   /* ---------- Mumbai clock ---------- */
@@ -903,9 +913,6 @@
     btn.appendChild(cv);
     li.appendChild(btn);
     inv.appendChild(li);
-    pixelIcon(tool.i, cv).then(ok => {
-      if (!ok) { cv.remove(); const f = document.createElement('span'); f.className = 'slot-fallback'; f.textContent = tool.n[0]; btn.appendChild(f); }
-    });
     const pick = () => select(idx);
     btn.addEventListener('mouseenter', pick);
     btn.addEventListener('focus', pick);
@@ -931,7 +938,19 @@
     if (cv.isConnected) big.getContext('2d').drawImage(cv, 0, 0);
     else { const bx = big.getContext('2d'); bx.fillStyle = C.lilac; bx.font = '12px Silkscreen'; bx.fillText(tool.n[0], 4, 12); }
   }
-  setTimeout(() => select(0), 600);
+  // logos come from a CDN: fetch them only when the inventory is near the screen
+  let iconsLoaded = false;
+  const loadIcons = () => {
+    if (iconsLoaded) return;
+    iconsLoaded = true;
+    slots.forEach(({ tool, cv, btn }, idx) => pixelIcon(tool.i, cv).then(ok => {
+      if (!ok) { cv.remove(); const f = document.createElement('span'); f.className = 'slot-fallback'; f.textContent = tool.n[0]; btn.appendChild(f); }
+      if (btn.classList.contains('selected')) select(idx); // refresh the inspector's copy of the logo
+    }));
+  };
+  const invIO = new IntersectionObserver(([e]) => { if (e.isIntersecting) { loadIcons(); invIO.disconnect(); } }, { rootMargin: '900px 0px' });
+  invIO.observe(inv);
+  select(0);
 
   $$('.filters .tab').forEach(f => f.addEventListener('click', () => {
     $$('.filters .tab').forEach(o => { o.classList.toggle('active', o === f); o.setAttribute('aria-pressed', o === f); });
@@ -961,7 +980,7 @@
     if (reduced) return;
     const t0 = performance.now(), DUR = 650;
     const step = now => {
-      const k = Math.min(1, (now - t0) / DUR);
+      const k = clamp((now - t0) / DUR, 0, 1); // rAF time can precede t0
       el.textContent = [...text].map((ch, i) => (ch === ' ' || i / text.length < k) ? ch : GLYPHS[(Math.random() * GLYPHS.length) | 0]).join('');
       if (k < 1) setTimeout(() => requestAnimationFrame(step), 40); else el.textContent = text;
     };

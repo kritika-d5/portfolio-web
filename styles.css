@@ -32,7 +32,7 @@ body {
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
-body.booting { overflow: hidden; }
+html.boot-on body { overflow: hidden; }
 ::selection { background: var(--pink); color: var(--bg); }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
@@ -99,15 +99,18 @@ body::after {
 /* ---------- boot screen ---------- */
 .boot {
   position: fixed; inset: 0; z-index: 400;
-  display: grid; place-items: center;
+  display: none; place-items: center;
+  background: var(--bg);
 }
+html.boot-on .boot { display: grid; }
+.boot.done { background: transparent; }
 .boot-dissolve { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
 .boot-inner { position: relative; font: 400 14px/1.9 var(--mono); color: var(--fg); min-width: 300px; }
 .boot-line { font: 700 18px var(--px); color: var(--pink); }
 .boot-bar { color: var(--lilac); white-space: pre; }
 .boot-sub { color: var(--dim); font-size: 12px; }
 .boot.done .boot-inner { visibility: hidden; }
-.boot.gone { display: none; }
+html.boot-on .boot.gone, .boot.gone { display: none; }
 .blink { animation: blink 1s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 

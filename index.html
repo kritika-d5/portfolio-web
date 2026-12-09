@@ -6,12 +6,21 @@
   <title>Kritika Dubey</title>
   <meta name="description" content="Kritika Dubey — full-stack developer and final-year computer engineering student in Mumbai. Building legal-tech RAG systems, observability platforms, real-time apps, and ML-powered tools." />
   <meta name="theme-color" content="#0a0a10" />
+  <script>
+    /* show the boot screen from first paint, once per session; never trap the page */
+    try {
+      if (!sessionStorage.getItem('kd-booted') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('boot-on');
+        setTimeout(function () { document.documentElement.classList.remove('boot-on'); }, 3500);
+      }
+    } catch (e) {}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Silkscreen:wght@400;700&family=Handjet:wght@700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=27" />
+  <link rel="stylesheet" href="styles.css?v=28" />
   <link rel="icon" type="image/png" href="planet.png" />
-  <script src="main.js?v=27" defer></script>
+  <script src="main.js?v=29" defer></script>
 </head>
 <body>
 

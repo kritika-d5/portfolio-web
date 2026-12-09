@@ -278,10 +278,14 @@
     const p = s.planet;
     if (s.mobile) {
       // fit the planet into the space between the nav and the intro text
+      // sit the planet just above the "hello, world" line, off to the right,
+      // sized to the gap so it never slides under the nav on short screens
       const tr = $('.hero-text').getBoundingClientRect();
-      const top = 56 / HPX, avail = (tr.top - r.top) / HPX - top - 6;
-      p.R = Math.round(clamp(Math.min(s.W * .32, avail * .4), 16, 80));
-      p.x = Math.round(s.W * .6); p.y = Math.round(top + avail / 2);
+      const navB = 56 / HPX, textTop = (tr.top - r.top) / HPX;
+      const avail = textTop - navB - 8;
+      p.R = Math.round(clamp(Math.min(s.W * .3, avail * .42), 14, 80));
+      p.y = Math.round(Math.max(textTop - 6 - p.R * 1.15, navB + 2 + p.R * 1.15));
+      p.x = Math.round(Math.min(s.W * .7, s.W - p.R * 1.3));
     } else {
       p.R = Math.round(clamp(Math.min(s.W * .16, s.H * .3), 30, 110));
       // keep clear of the headline on medium screens: hug the right edge

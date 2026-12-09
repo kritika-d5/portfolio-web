@@ -178,7 +178,7 @@ html.has-cursor .cursor { display: block; }
 .hero-text a { pointer-events: auto; }
 .kicker { color: var(--pink); font-size: 14px; margin-bottom: 14px; }
 .hero h1 {
-  font: 700 clamp(84px, 16vw, 224px)/.82 "Handjet", var(--px);
+  font: 700 clamp(70px, 14vw, 180px)/.82 "Handjet", var(--px);
   letter-spacing: 0;
   text-shadow: 0 0 24px rgba(10, 10, 16, .95), 6px 6px 0 rgba(180, 156, 255, .18);
 }

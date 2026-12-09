@@ -277,7 +277,6 @@
     s.mobile = r.width < 720;
     const p = s.planet;
     if (s.mobile) {
-      // fit the planet into the space between the nav and the intro text
       // sit the planet just above the "hello, world" line, off to the right,
       // sized to the gap so it never slides under the nav on short screens
       const tr = $('.hero-text').getBoundingClientRect();
@@ -287,9 +286,20 @@
       p.y = Math.round(Math.max(textTop - 6 - p.R * 1.15, navB + 2 + p.R * 1.15));
       p.x = Math.round(Math.min(s.W * .7, s.W - p.R * 1.3));
     } else {
-      p.R = Math.round(clamp(Math.min(s.W * .16, s.H * .3), 30, 110));
-      // keep clear of the headline on medium screens: hug the right edge
-      p.x = Math.round(Math.max(s.W * .72, s.W - p.R * 1.35)); p.y = Math.round(s.H * .5);
+      // keep the planet inside the content column, beside the intro text,
+      // shrinking it if the space between them is narrow
+      // right edge of the actual glyphs (block boxes are wider than the words)
+      const ext = el => {
+        let right = 0; const g = document.createRange();
+        const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+        while (w.nextNode()) { if (!w.currentNode.data.trim()) continue; g.selectNodeContents(w.currentNode); right = Math.max(right, g.getBoundingClientRect().right); }
+        return right;
+      };
+      const textR = (Math.max(...['.kicker', '.hero h1', '.lede', '.hero-links'].map(q => $(q)).filter(Boolean).map(ext)) - r.left) / HPX;
+      const colR = (r.width - parseFloat(getComputedStyle(hero).paddingRight)) / HPX;
+      const gap = colR - textR;
+      p.R = Math.round(clamp(Math.min(s.W * .16, s.H * .3, gap / 2.2), 24, 110));
+      p.x = Math.round(Math.max(textR + p.R * 1.25, colR - p.R * 1.05)); p.y = Math.round(s.H * .5);
     }
     const S = Math.ceil(p.R * 2.3) + 2;
     planetOff.width = planetOff.height = S;
@@ -940,7 +950,7 @@
         <div><h3>${tool.n}</h3><p class="cat">[ ${CATS[tool.c]} ]</p></div></div>${uses}`;
     const big = $('canvas', inspect);
     if (cv.isConnected) big.getContext('2d').drawImage(cv, 0, 0);
-    else { const bx = big.getContext('2d'); bx.fillStyle = C.lilac; bx.font = '12px Silkscreen'; bx.fillText(tool.n[0], 4, 12); }
+    else { const bx = big.getContext('2d'); bx.fillStyle = C.lilac; bx.font = '12px Tiny5'; bx.fillText(tool.n[0], 4, 12); }
   }
   // logos come from a CDN: fetch them only when the inventory is near the screen
   let iconsLoaded = false;
